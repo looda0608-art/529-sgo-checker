@@ -204,7 +204,7 @@
     ctx.fillStyle = '#6b7c96'; ctx.font = '400 16px Arial, sans-serif';
     ctx.fillText('Estimate only — not tax advice. IRS participating-state list Dec 8, 2026; tracker Dec 15, 2026. Confirm with the IRS before donating.', 56, 590);
     ctx.fillStyle = '#4fd1c5'; ctx.font = '700 19px Arial, sans-serif';
-    ctx.fillText('looda0608-art.github.io/529-sgo-checker/', 56, 640);
+    ctx.fillText('loodatools.com/529-sgo-checker/', 56, 640);
     return cv;
   }
 
