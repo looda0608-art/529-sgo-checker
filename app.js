@@ -236,6 +236,16 @@
       el.addEventListener('change', function () { recalc(); });
     });
     $('#resetBtn').addEventListener('click', function () { applyInput(E.defaults()); recalc(); });
+    var tryBtn = $('#trySampleBtn');
+    if (tryBtn) tryBtn.addEventListener('click', function () {
+      applyInput({ state: 'FL', filing: 'MFJ', income: 180000, children: 2, donation: 3400, stateCredit: 0, k12PerChild: 15000 });
+      recalc();
+      var m = $('#copyMsg');
+      if (m) {
+        m.textContent = 'Sample loaded — FL · MFJ · $180K · 2 kids · $3,400 gift';
+        setTimeout(function () { if (m.textContent.indexOf('Sample loaded') === 0) m.textContent = ''; }, 2800);
+      }
+    });
     $('#copyBtn').addEventListener('click', function () { if (current) copyText(summaryText(current.res), $('#copyMsg'), 'Summary copied!'); });
     $('#linkBtn').addEventListener('click', function () {
       var url = location.origin + location.pathname + '?' + toQuery(current.raw);
