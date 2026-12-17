@@ -176,6 +176,38 @@
   ]
 }
 </script>
+<style id="dens-css">
+.dens-answer{max-width:1080px;margin:18px auto 0;padding:14px 18px;border-left:4px solid #2563eb;border-radius:12px;background:rgba(37,99,235,.08);line-height:1.6;font-size:15.5px}
+.dens-answer p{margin:0 0 8px}
+.dens-answer p:last-child{margin-bottom:0}
+.dens-answer .dens-no{font-size:14.2px;opacity:.92}
+.dens-block{max-width:1080px;margin:26px auto 0;padding:20px 22px;box-sizing:border-box;border:1px solid rgba(127,127,127,.35);border-radius:16px;background:rgba(127,127,127,.06)}
+.dens-block h2{margin:0 0 10px;font-size:22px;line-height:1.3}
+.dens-block h3{margin:18px 0 6px;font-size:16.5px}
+.dens-block p,.dens-block li{font-size:14.8px;line-height:1.62}
+.dens-block ul{padding-left:20px;margin:6px 0 10px}
+.dens-block a{text-decoration:underline;text-underline-offset:2px}
+.dens-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 4px}
+.dens-tbl{width:100%;border-collapse:collapse;font-size:13.8px;line-height:1.45;min-width:560px}
+.dens-tbl th,.dens-tbl td{border:1px solid rgba(127,127,127,.35);padding:7px 9px;text-align:left;vertical-align:top}
+.dens-tbl thead th{background:rgba(127,127,127,.14);font-weight:700;white-space:nowrap}
+.dens-tbl tr:nth-child(even) td{background:rgba(127,127,127,.04)}
+.dens-note{font-size:12.6px;opacity:.72;margin:4px 0 0}
+.dens-src{font-size:13.6px;line-height:1.7;margin:10px 0 0}
+.dens-src a{text-decoration:underline;text-underline-offset:2px}
+.dens-assume{max-width:1080px;margin:26px auto 0;padding:16px 20px;box-sizing:border-box;border:1px dashed rgba(127,127,127,.55);border-radius:14px;background:rgba(127,127,127,.05);font-size:13.8px;line-height:1.6}
+.dens-assume h2{font-size:16px;margin:0 0 6px}
+.dens-assume ul{margin:4px 0 0;padding-left:20px}
+.dens-assume li{margin:0 0 3px}
+.dens-more{max-width:1080px;margin:26px auto 0;padding:0 0 4px;font-size:14.8px;line-height:1.7}
+.dens-more h2{font-size:18px;margin:0 0 6px}
+.dens-more a{text-decoration:underline;text-underline-offset:2px}
+.ad-slot{margin:26px auto;clear:both;text-align:center;max-width:1080px}
+.ad-slot[hidden]{display:none}
+.ad-slot:not([hidden]){min-height:280px}
+@media(max-width:600px){.ad-slot:not([hidden]){min-height:250px}}
+@media(max-width:560px){.dens-block{padding:16px 14px}.dens-answer{padding:12px 14px}}
+</style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T49T0RE5WC"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -183,6 +215,7 @@
   gtag('js', new Date());
   gtag('config', 'G-T49T0RE5WC');
 </script>
+
 </head>
 <body>
 <header class="topbar">
@@ -211,6 +244,12 @@
       <span>✓ No sign-up · runs in your browser</span>
     </div>
   </section>
+
+<section class="dens-answer" aria-label="Short answer">
+  <p><strong>Short answer.</strong> From 2027 (tax years ending after Dec 31, 2026) you can claim a nonrefundable federal credit of up to <strong>$1,700</strong> &mdash; <strong>$3,400</strong> on a joint return when each spouse gives $1,700 &mdash; for a cash gift to a Scholarship Granting Organization (SGO) in a participating state under <strong>IRC &sect;25F</strong>. You do not have to live in the state you give in. But check four things first: 32 states were on the IRS participating-state list as of Dec 8, 2026 (Virginia disputed; Pennsylvania and D.C. announced; Arizona, Illinois, Minnesota, Oregon and Wisconsin declined); the SGO must be on the state&rsquo;s approved list when you give; any state credit for the same gift cuts the federal credit dollar for dollar; and the credited amount cannot also be deducted under &sect;170. Claim it on Form 8525.</p>
+  <p class="dens-no"><strong>Don&rsquo;t use this calculator if</strong> you are a business or C-corp, plan to give stock or property rather than cash (only cash qualifies), or need the list of individual approved SGOs &mdash; check the IRS and state lists; this calculator models the &sect;25F credit and the 529 K&ndash;12 cap only.</p>
+</section>
+<div class="ad-slot" data-ad-slot="top" hidden></div>
 
   <section id="calculator" class="calc" aria-labelledby="calcTitle">
     <h2 id="calcTitle">Your situation</h2>
@@ -345,7 +384,10 @@
     </div>
   </section>
 
-  <section id="states" class="card">
+  <div class="ad-slot" data-ad-slot="result" hidden></div>
+
+
+<section id="states" class="card">
     <h2>State traffic light — 2027 participation</h2>
     <p class="dim">🟢 on the IRS participating-state list · 🟡 announced, disputed, or no election on record · 🔴 will not participate in 2027. Source: IRS list (Dec 8, 2026) and Ballotpedia tracker (Dec 15, 2026).</p>
     <div class="statelegend" id="stateLegend"></div>
@@ -389,7 +431,42 @@
     </ol>
   </section>
 
-  <section id="faq" class="faq card">
+  <section class="dens-block" id="traps" aria-labelledby="trapsTitle">
+  <h2 id="trapsTitle">Three ways a $1,700 gift turns into less than you expect</h2>
+  <h3>1 &middot; A state credit can erase the federal credit</h3>
+  <p>A $1,700 gift in a state that gives a 100% state credit for the same contribution leaves a federal &sect;25F credit
+  of <strong>$0</strong> &mdash; &sect;25F(b)(2) reduces it dollar for dollar. A state income tax <em>deduction</em> does
+  not reduce it. Enter the state credit you would claim above to see the net.</p>
+  <h3>2 &middot; Nonrefundable &mdash; and five years to use it</h3>
+  <p>If your 2027 federal income tax is $900, a $1,700 gift earns a <strong>$900 credit this year</strong> and the unused
+  $800 carries forward up to five years (first in, first out). Above $1,700 per spouse there is no credit on the excess,
+  and the credited part also loses the charitable deduction (&sect;25F(e)).</p>
+  <h3>3 &middot; The gift is not the same as a 529 withdrawal</h3>
+  <p>You can use both in the same year: the &sect;25F credit is for a cash gift to an SGO; a 529 pays your own
+  child&rsquo;s K&ndash;12 expenses tax-free up to $20,000 per beneficiary. Gifts of stock or a donor-advised fund do not
+  qualify for the credit.</p>
+  <h3>&sect;25F credit vs 529 K&ndash;12 withdrawal (2027)</h3>
+  <div class="dens-scroll">
+  <table class="dens-tbl">
+    <thead><tr><th></th><th>&sect;25F federal scholarship credit</th><th>529 K&ndash;12 withdrawal</th></tr></thead>
+    <tbody>
+      <tr><td>What it is</td><td>Nonrefundable credit for a cash gift</td><td>Tax-free withdrawal for qualified K&ndash;12 expenses</td></tr>
+      <tr><td>Amount / cap</td><td>Up to $1,700 per donor ($3,400 joint if each spouse gives $1,700)</td><td>$20,000 per beneficiary per year (from 2026); tuition $20,000 cap</td></tr>
+      <tr><td>Who gets the money</td><td>An approved SGO in a participating state</td><td>Your child&rsquo;s school, tutor, curriculum or test fees</td></tr>
+      <tr><td>Income test</td><td>None for the donor; student household &le; 300% of area median income</td><td>None</td></tr>
+      <tr><td>State role</td><td>State must participate; donor&rsquo;s residence does not matter</td><td>State conformity to federal K&ndash;12 rules varies</td></tr>
+      <tr><td>How it is reported</td><td>Form 8525 with the donor number from the SGO</td><td>Form 1099-Q; non-qualified amounts on Form 5329</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="dens-note">Sources: IRC &sect;25F (OBBBA &sect;70411), IRS Federal Scholarship Tax Credit pages, temporary regulations (Oct 2, 2026), IRC &sect;529(c)(7) as amended by OBBBA &sect;70413, IRS Topic 313.</p>
+  <p>Timing a large charitable gift in 2027? The <a href="https://loodatools.com/salt-bunching/">SALT + charitable bunching
+  optimizer</a> shows how it stacks with the 0.5%-of-AGI floor. For education and premium cliffs together, see
+  <a href="https://loodatools.com/cliffmap/">CliffMap</a> and <a href="https://loodatools.com/aca-magi-cliff/">ACA MAGI
+  400% FPL calculator</a>.</p>
+</section>
+
+<section id="faq" class="faq card">
     <h2>Frequently asked questions</h2>
     <details open>
       <summary>What is the new §25F federal Scholarship Tax Credit?</summary>
@@ -453,9 +530,22 @@
       <li>Rev. Proc. 2025-32 §4.01, §4.14 — 2026 brackets and standard deduction (the 2027 figures come from Rev. Proc. 2026-35 §3.01).</li>
     </ul>
     <p class="disclaimer">This tool provides general information and estimates for educational purposes only. It is not tax, legal or accounting advice. State participation can change and the IRS updates its list — confirm with the IRS and a qualified tax professional before donating.</p>
+  
+<p class="dens-src"><strong>Official sources:</strong> <a href="https://www.irs.gov/credits-deductions/individuals/federal-scholarship-tax-credit-fstc-for-individuals" target="_blank" rel="noopener nofollow">IRS FSTC for individuals</a> · <a href="https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states" target="_blank" rel="noopener nofollow">IRS FSTC participating states (Dec 8, 2026)</a> · <a href="https://www.law.cornell.edu/uscode/text/26/25F" target="_blank" rel="noopener nofollow">IRC &sect;25F</a> · <a href="https://www.law.cornell.edu/uscode/text/26/529" target="_blank" rel="noopener nofollow">IRC &sect;529</a> · <a href="https://www.irs.gov/taxtopics/tc313" target="_blank" rel="noopener nofollow">IRS Topic 313</a> · <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" target="_blank" rel="noopener nofollow">Rev. Proc. 2025-32</a> · <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" target="_blank" rel="noopener nofollow">Rev. Proc. 2026-35</a></p>
   </section>
 
-  <section class="more" aria-labelledby="moreTitle">
+  <div class="dens-assume">
+  <h2>Assumptions &amp; limitations</h2>
+  <ul>
+    <li><strong>Tax year:</strong> 2027 (first year of &sect;25F; contributions must be cash made in 2027); 529 K&ndash;12 cap from 2026.</li>
+    <li><strong>Credit:</strong> nonrefundable, limited to tax liability (&sect;26(a)), unused credit carried forward up to 5 years; reduced dollar for dollar by any state credit for the same gift.</li>
+    <li><strong>Income</strong> is used only to estimate 2027 federal tax and to explain the student-side 300% area-median-income test; there is no donor income limit.</li>
+    <li>State participation is as of the IRS list dated Dec 8, 2026 and can change; confirm the SGO is on the IRS and state lists at the time of the gift.</li>
+    <li>Federal income tax only &mdash; state tax, AMT and credits other than &sect;25F are not modeled. Educational estimate, not tax or legal advice.</li>
+  </ul>
+</div>
+
+<section class="more" aria-labelledby="moreTitle">
     <h2 id="moreTitle">More free US tax calculators</h2>
     <div class="moregrid">
       <a href="https://loodatools.com/salt-bunching/">🇺🇸 SALT + Charitable Bunching 2-Year Optimizer</a>
